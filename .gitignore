@@ -1,0 +1,12 @@
+.vscode
+.venv
+dataset/*
+dataset/**/*
+dataset/**/**/*
+saved_model/*
+saved_model/**/*
+tfjs_model/*
+tfjs_model/**/*
+tflite_model/*
+best_model.keras
+!.gitkeep
